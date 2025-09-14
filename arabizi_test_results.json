@@ -1,0 +1,1275 @@
+{
+  "category_results": {
+    "greetings": {
+      "accuracy": 0.8888888888888888,
+      "correct": 8,
+      "total": 9,
+      "results": [
+        {
+          "input": "marhaba",
+          "expected": "مرحبا",
+          "actual": "مرحبا",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 3.0994415283203125e-06
+        },
+        {
+          "input": "mar7aba",
+          "expected": "مرحبا",
+          "actual": "مرحبا",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 2.1457672119140625e-06
+        },
+        {
+          "input": "ahlan",
+          "expected": "أهلا",
+          "actual": "أهلا",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 1.1920928955078125e-06
+        },
+        {
+          "input": "a7lan",
+          "expected": "أهلا",
+          "actual": "أهلا",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 0.0
+        },
+        {
+          "input": "salam",
+          "expected": "سلام",
+          "actual": "سلام",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 9.5367431640625e-07
+        },
+        {
+          "input": "salaam",
+          "expected": "سلام",
+          "actual": "سلام",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 0.0
+        },
+        {
+          "input": "ahlan w sahlan",
+          "expected": "أهلا وسهلا",
+          "actual": "أحلإن و صإحلان",
+          "confidence": 0.4,
+          "is_correct": false,
+          "processing_time": 0.002112150192260742
+        },
+        {
+          "input": "tfadal",
+          "expected": "تفضل",
+          "actual": "تفضل",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 1.9073486328125e-06
+        },
+        {
+          "input": "tfaddali",
+          "expected": "تفضلي",
+          "actual": "تفضلي",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 9.5367431640625e-07
+        }
+      ]
+    },
+    "common_phrases": {
+      "accuracy": 0.875,
+      "correct": 14,
+      "total": 16,
+      "results": [
+        {
+          "input": "kifak",
+          "expected": "كيفك",
+          "actual": "كيفك",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 1.1920928955078125e-06
+        },
+        {
+          "input": "kifik",
+          "expected": "كيفك",
+          "actual": "كيفك",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 9.5367431640625e-07
+        },
+        {
+          "input": "shu akhbarak",
+          "expected": "شو أخبارك",
+          "actual": "صحو إكحبإراك",
+          "confidence": 0.64,
+          "is_correct": false,
+          "processing_time": 0.0010249614715576172
+        },
+        {
+          "input": "shw a5barak",
+          "expected": "شو أخبارك",
+          "actual": "سحو اخبإرأك",
+          "confidence": 0.64,
+          "is_correct": false,
+          "processing_time": 0.0003399848937988281
+        },
+        {
+          "input": "yalla",
+          "expected": "يلا",
+          "actual": "يلا",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 1.1920928955078125e-06
+        },
+        {
+          "input": "ya3ni",
+          "expected": "يعني",
+          "actual": "يعني",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 0.0
+        },
+        {
+          "input": "wallah",
+          "expected": "والله",
+          "actual": "والله",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 9.5367431640625e-07
+        },
+        {
+          "input": "walla",
+          "expected": "والله",
+          "actual": "والله",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 1.1920928955078125e-06
+        },
+        {
+          "input": "inshallah",
+          "expected": "إن شاء الله",
+          "actual": "إن شاء الله",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 0.0
+        },
+        {
+          "input": "inshalla",
+          "expected": "إن شاء الله",
+          "actual": "إن شاء الله",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 9.5367431640625e-07
+        },
+        {
+          "input": "alhamdulillah",
+          "expected": "الحمد لله",
+          "actual": "الحمد لله",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 1.1920928955078125e-06
+        },
+        {
+          "input": "el7amdulillah",
+          "expected": "الحمد لله",
+          "actual": "الحمد لله",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 0.0
+        },
+        {
+          "input": "mabrouk",
+          "expected": "مبروك",
+          "actual": "مبروك",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 7.152557373046875e-07
+        },
+        {
+          "input": "mabruk",
+          "expected": "مبروك",
+          "actual": "مبروك",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 0.0
+        },
+        {
+          "input": "ma3 salame",
+          "expected": "مع السلامة",
+          "actual": "مع السلامة",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 0.0
+        },
+        {
+          "input": "ma3salame",
+          "expected": "مع السلامة",
+          "actual": "مع السلامة",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 0.0
+        }
+      ]
+    },
+    "family_terms": {
+      "accuracy": 0.25,
+      "correct": 3,
+      "total": 12,
+      "results": [
+        {
+          "input": "habibi",
+          "expected": "حبيبي",
+          "actual": "حبيبي",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 9.5367431640625e-07
+        },
+        {
+          "input": "7abibi",
+          "expected": "حبيبي",
+          "actual": "حبيبي",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 1.1920928955078125e-06
+        },
+        {
+          "input": "habibti",
+          "expected": "حبيبتي",
+          "actual": "حبيبتي",
+          "confidence": 0.95,
+          "is_correct": true,
+          "processing_time": 9.5367431640625e-07
+        },
+        {
+          "input": "mama",
+          "expected": "ماما",
+          "actual": "مامإ",
+          "confidence": 0.58,
+          "is_correct": false,
+          "processing_time": 2.002716064453125e-05
+        },
+        {
+          "input": "baba",
+          "expected": "بابا",
+          "actual": "بابإ",
+          "confidence": 0.66,
+          "is_correct": false,
+          "processing_time": 1.7881393432617188e-05
+        },
+        {
+          "input": "papa",
+          "expected": "بابا",
+          "actual": "بابإ",
+          "confidence": 0.64,
+          "is_correct": false,
+          "processing_time": 1.6927719116210938e-05
+        },
+        {
+          "input": "akhti",
+          "expected": "أختي",
+          "actual": "اكهطي",
+          "confidence": 0.4600000000000001,
+          "is_correct": false,
+          "processing_time": 4.076957702636719e-05
+        },
+        {
+          "input": "akhi",
+          "expected": "أخي",
+          "actual": "إكهي",
+          "confidence": 0.46799999999999997,
+          "is_correct": false,
+          "processing_time": 2.09808349609375e-05
+        },
+        {
+          "input": "ibn",
+          "expected": "ابن",
+          "actual": "يبن",
+          "confidence": 0.52,
+          "is_correct": false,
+          "processing_time": 5.0067901611328125e-06
+        },
+        {
+          "input": "bint",
+          "expected": "بنت",
+          "actual": "بينت",
+          "confidence": 0.6120000000000001,
+          "is_correct": false,
+          "processing_time": 6.9141387939453125e-06
+        },
+        {
+          "input": "sitti",
+          "expected": "ستي",
+          "actual": "صيتتي",
+          "confidence": 0.4,
+          "is_correct": false,
+          "processing_time": 2.09808349609375e-05
+        },
+        {
+          "input": "jiddi",
+          "expected": "جدي",
+          "actual": "جيضدي",
+          "confidence": 0.396,
+          "is_correct": false,
+          "processing_time": 1.1920928955078125e-05
+        }
+      ]
+    },
+    "verbs": {
+      "accuracy": 0.058823529411764705,
+      "correct": 1,
+      "total": 17,
+      "results": [
+        {
+          "input": "b7eb",
+          "expected": "بحب",
+          "actual": "بحيب",
+          "confidence": 0.64,
+          "is_correct": false,
+          "processing_time": 7.152557373046875e-06
+        },
+        {
+          "input": "ba7eb",
+          "expected": "بأحب",
+          "actual": "بإحيب",
+          "confidence": 0.64,
+          "is_correct": false,
+          "processing_time": 1.5020370483398438e-05
+        },
+        {
+          "input": "b7ib",
+          "expected": "بحب",
+          "actual": "بحيب",
+          "confidence": 0.6200000000000001,
+          "is_correct": false,
+          "processing_time": 4.76837158203125e-06
+        },
+        {
+          "input": "bade",
+          "expected": "بدي",
+          "actual": "بادة",
+          "confidence": 0.76,
+          "is_correct": false,
+          "processing_time": 2.288818359375e-05
+        },
+        {
+          "input": "badi",
+          "expected": "بدي",
+          "actual": "بإدي",
+          "confidence": 0.64,
+          "is_correct": false,
+          "processing_time": 1.3828277587890625e-05
+        },
+        {
+          "input": "bidy",
+          "expected": "بدي",
+          "actual": "بيضي",
+          "confidence": 0.632,
+          "is_correct": false,
+          "processing_time": 7.152557373046875e-06
+        },
+        {
+          "input": "ra7",
+          "expected": "راح",
+          "actual": "راح",
+          "confidence": 0.5,
+          "is_correct": true,
+          "processing_time": 7.152557373046875e-06
+        },
+        {
+          "input": "rah",
+          "expected": "راح",
+          "actual": "راه",
+          "confidence": 0.5,
+          "is_correct": false,
+          "processing_time": 1.1682510375976562e-05
+        },
+        {
+          "input": "ija",
+          "expected": "إجا",
+          "actual": "يجإ",
+          "confidence": 0.48,
+          "is_correct": false,
+          "processing_time": 7.152557373046875e-06
+        },
+        {
+          "input": "ta3al",
+          "expected": "تعال",
+          "actual": "تاعأل",
+          "confidence": 0.5,
+          "is_correct": false,
+          "processing_time": 3.814697265625e-05
+        },
+        {
+          "input": "ta3ali",
+          "expected": "تعالي",
+          "actual": "طأعالي",
+          "confidence": 0.492,
+          "is_correct": false,
+          "processing_time": 5.316734313964844e-05
+        },
+        {
+          "input": "roo7",
+          "expected": "روح",
+          "actual": "رووح",
+          "confidence": 0.4600000000000001,
+          "is_correct": false,
+          "processing_time": 8.344650268554688e-06
+        },
+        {
+          "input": "rou7",
+          "expected": "روح",
+          "actual": "رووح",
+          "confidence": 0.4600000000000001,
+          "is_correct": false,
+          "processing_time": 7.152557373046875e-06
+        },
+        {
+          "input": "shoof",
+          "expected": "شوف",
+          "actual": "شووف",
+          "confidence": 0.43999999999999995,
+          "is_correct": false,
+          "processing_time": 2.5033950805664062e-05
+        },
+        {
+          "input": "shouf",
+          "expected": "شوف",
+          "actual": "شووف",
+          "confidence": 0.43999999999999995,
+          "is_correct": false,
+          "processing_time": 2.5033950805664062e-05
+        },
+        {
+          "input": "a3mel",
+          "expected": "أعمل",
+          "actual": "إعميل",
+          "confidence": 0.42000000000000004,
+          "is_correct": false,
+          "processing_time": 1.811981201171875e-05
+        },
+        {
+          "input": "a3mal",
+          "expected": "أعمل",
+          "actual": "اعمأل",
+          "confidence": 0.41200000000000003,
+          "is_correct": false,
+          "processing_time": 2.288818359375e-05
+        }
+      ]
+    },
+    "numbers_time": {
+      "accuracy": 0.06666666666666667,
+      "correct": 1,
+      "total": 15,
+      "results": [
+        {
+          "input": "wa7ad",
+          "expected": "واحد",
+          "actual": "وإحاد",
+          "confidence": 0.512,
+          "is_correct": false,
+          "processing_time": 3.4809112548828125e-05
+        },
+        {
+          "input": "had",
+          "expected": "حد",
+          "actual": "حاد",
+          "confidence": 0.42000000000000004,
+          "is_correct": false,
+          "processing_time": 2.09808349609375e-05
+        },
+        {
+          "input": "tnen",
+          "expected": "تنين",
+          "actual": "طنين",
+          "confidence": 0.5,
+          "is_correct": false,
+          "processing_time": 1.0967254638671875e-05
+        },
+        {
+          "input": "itnen",
+          "expected": "اتنين",
+          "actual": "يطنين",
+          "confidence": 0.5,
+          "is_correct": false,
+          "processing_time": 1.0967254638671875e-05
+        },
+        {
+          "input": "tlate",
+          "expected": "تلاتة",
+          "actual": "طلاتة",
+          "confidence": 0.48800000000000004,
+          "is_correct": false,
+          "processing_time": 4.506111145019531e-05
+        },
+        {
+          "input": "thalatha",
+          "expected": "ثلاثة",
+          "actual": "تحإلأطحا",
+          "confidence": 0.38,
+          "is_correct": false,
+          "processing_time": 0.0012149810791015625
+        },
+        {
+          "input": "yom",
+          "expected": "يوم",
+          "actual": "يوم",
+          "confidence": 0.6000000000000001,
+          "is_correct": true,
+          "processing_time": 1.2159347534179688e-05
+        },
+        {
+          "input": "youm",
+          "expected": "يوم",
+          "actual": "يووم",
+          "confidence": 0.6000000000000001,
+          "is_correct": false,
+          "processing_time": 1.0013580322265625e-05
+        },
+        {
+          "input": "nhar",
+          "expected": "نهار",
+          "actual": "نحار",
+          "confidence": 0.48,
+          "is_correct": false,
+          "processing_time": 1.811981201171875e-05
+        },
+        {
+          "input": "sa3a",
+          "expected": "ساعة",
+          "actual": "صإعا",
+          "confidence": 0.4600000000000001,
+          "is_correct": false,
+          "processing_time": 3.1948089599609375e-05
+        },
+        {
+          "input": "wa2t",
+          "expected": "وقت",
+          "actual": "وإءت",
+          "confidence": 0.6520000000000001,
+          "is_correct": false,
+          "processing_time": 1.4066696166992188e-05
+        },
+        {
+          "input": "bukra",
+          "expected": "بكرا",
+          "actual": "بوكرا",
+          "confidence": 0.5800000000000001,
+          "is_correct": false,
+          "processing_time": 9.059906005859375e-06
+        },
+        {
+          "input": "boukra",
+          "expected": "بكرا",
+          "actual": "بووكرأ",
+          "confidence": 0.5800000000000001,
+          "is_correct": false,
+          "processing_time": 2.3603439331054688e-05
+        },
+        {
+          "input": "mberi7",
+          "expected": "مبارح",
+          "actual": "مبيريح",
+          "confidence": 0.43999999999999995,
+          "is_correct": false,
+          "processing_time": 1.0967254638671875e-05
+        },
+        {
+          "input": "ams",
+          "expected": "أمس",
+          "actual": "امص",
+          "confidence": 0.42800000000000005,
+          "is_correct": false,
+          "processing_time": 1.2874603271484375e-05
+        }
+      ]
+    },
+    "food_basic": {
+      "accuracy": 0.09090909090909091,
+      "correct": 1,
+      "total": 11,
+      "results": [
+        {
+          "input": "akl",
+          "expected": "أكل",
+          "actual": "اكل",
+          "confidence": 0.43999999999999995,
+          "is_correct": false,
+          "processing_time": 7.867813110351562e-06
+        },
+        {
+          "input": "akel",
+          "expected": "أكل",
+          "actual": "اكيل",
+          "confidence": 0.43999999999999995,
+          "is_correct": false,
+          "processing_time": 1.5974044799804688e-05
+        },
+        {
+          "input": "may",
+          "expected": "مي",
+          "actual": "مأي",
+          "confidence": 0.4600000000000001,
+          "is_correct": false,
+          "processing_time": 8.821487426757812e-06
+        },
+        {
+          "input": "mayy",
+          "expected": "مي",
+          "actual": "مإيي",
+          "confidence": 0.4600000000000001,
+          "is_correct": false,
+          "processing_time": 1.0013580322265625e-05
+        },
+        {
+          "input": "moy",
+          "expected": "موي",
+          "actual": "موي",
+          "confidence": 0.45200000000000007,
+          "is_correct": true,
+          "processing_time": 4.0531158447265625e-06
+        },
+        {
+          "input": "khubz",
+          "expected": "خبز",
+          "actual": "خوبظ",
+          "confidence": 0.4,
+          "is_correct": false,
+          "processing_time": 1.5735626220703125e-05
+        },
+        {
+          "input": "khobz",
+          "expected": "خبز",
+          "actual": "خوبظ",
+          "confidence": 0.4,
+          "is_correct": false,
+          "processing_time": 1.4066696166992188e-05
+        },
+        {
+          "input": "lahme",
+          "expected": "لحمة",
+          "actual": "لاحمة",
+          "confidence": 0.5800000000000001,
+          "is_correct": false,
+          "processing_time": 2.5033950805664062e-05
+        },
+        {
+          "input": "la7me",
+          "expected": "لحمة",
+          "actual": "لاحمة",
+          "confidence": 0.5800000000000001,
+          "is_correct": false,
+          "processing_time": 1.4066696166992188e-05
+        },
+        {
+          "input": "samak",
+          "expected": "سمك",
+          "actual": "صامأك",
+          "confidence": 0.47200000000000003,
+          "is_correct": false,
+          "processing_time": 3.719329833984375e-05
+        },
+        {
+          "input": "samek",
+          "expected": "سمك",
+          "actual": "سأميك",
+          "confidence": 0.47200000000000003,
+          "is_correct": false,
+          "processing_time": 3.4809112548828125e-05
+        }
+      ]
+    },
+    "adjectives": {
+      "accuracy": 0.16666666666666666,
+      "correct": 2,
+      "total": 12,
+      "results": [
+        {
+          "input": "helou",
+          "expected": "حلو",
+          "actual": "حةلوو",
+          "confidence": 0.42000000000000004,
+          "is_correct": false,
+          "processing_time": 2.09808349609375e-05
+        },
+        {
+          "input": "hilou",
+          "expected": "حلو",
+          "actual": "حيلوو",
+          "confidence": 0.42000000000000004,
+          "is_correct": false,
+          "processing_time": 1.2159347534179688e-05
+        },
+        {
+          "input": "7lou",
+          "expected": "حلو",
+          "actual": "حلوو",
+          "confidence": 0.41200000000000003,
+          "is_correct": false,
+          "processing_time": 5.7220458984375e-06
+        },
+        {
+          "input": "ktir",
+          "expected": "كتير",
+          "actual": "كتير",
+          "confidence": 0.4600000000000001,
+          "is_correct": true,
+          "processing_time": 7.152557373046875e-06
+        },
+        {
+          "input": "kter",
+          "expected": "كتر",
+          "actual": "كتير",
+          "confidence": 0.45200000000000007,
+          "is_correct": false,
+          "processing_time": 9.059906005859375e-06
+        },
+        {
+          "input": "waijd",
+          "expected": "وايد",
+          "actual": "وأيجد",
+          "confidence": 0.48000000000000004,
+          "is_correct": false,
+          "processing_time": 1.6927719116210938e-05
+        },
+        {
+          "input": "shway",
+          "expected": "شوي",
+          "actual": "سهوإي",
+          "confidence": 0.43999999999999995,
+          "is_correct": false,
+          "processing_time": 3.504753112792969e-05
+        },
+        {
+          "input": "schwayy",
+          "expected": "شوي",
+          "actual": "سكحوايي",
+          "confidence": 0.43999999999999995,
+          "is_correct": false,
+          "processing_time": 9.393692016601562e-05
+        },
+        {
+          "input": "kbir",
+          "expected": "كبير",
+          "actual": "كبير",
+          "confidence": 0.4,
+          "is_correct": true,
+          "processing_time": 5.245208740234375e-06
+        },
+        {
+          "input": "kabir",
+          "expected": "كبير",
+          "actual": "كأبير",
+          "confidence": 0.392,
+          "is_correct": false,
+          "processing_time": 1.0251998901367188e-05
+        },
+        {
+          "input": "zghir",
+          "expected": "زغير",
+          "actual": "زغحير",
+          "confidence": 0.388,
+          "is_correct": false,
+          "processing_time": 2.5987625122070312e-05
+        },
+        {
+          "input": "saghir",
+          "expected": "صغير",
+          "actual": "صأجحير",
+          "confidence": 0.38,
+          "is_correct": false,
+          "processing_time": 7.295608520507812e-05
+        }
+      ]
+    },
+    "complex_phrases": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 7,
+      "results": [
+        {
+          "input": "habibi ya nour el 3ein",
+          "expected": "حبيبي يا نور العين",
+          "actual": "هإبيبي يا ناور يل عيين",
+          "confidence": 0.4,
+          "is_correct": false,
+          "processing_time": 0.0006639957427978516
+        },
+        {
+          "input": "wallah ma b3ref",
+          "expected": "والله ما بعرف",
+          "actual": "وإللاح ما بعرةف",
+          "confidence": 0.4,
+          "is_correct": false,
+          "processing_time": 0.00037479400634765625
+        },
+        {
+          "input": "sho betgool",
+          "expected": "شو بتقول",
+          "actual": "شو بةطغوول",
+          "confidence": 0.30000000000000004,
+          "is_correct": false,
+          "processing_time": 0.00022101402282714844
+        },
+        {
+          "input": "ashams mar7aban",
+          "expected": "أشمس مرحبا",
+          "actual": "إسحامس مارحأبإن",
+          "confidence": 0.4,
+          "is_correct": false,
+          "processing_time": 0.0061991214752197266
+        },
+        {
+          "input": "b7ebak ktir",
+          "expected": "بحبك كتير",
+          "actual": "بحةباك كتير",
+          "confidence": 0.4,
+          "is_correct": false,
+          "processing_time": 4.887580871582031e-05
+        },
+        {
+          "input": "tfadalo 3al akl",
+          "expected": "تفضلوا عالأكل",
+          "actual": "طفإدالو عأل أكل",
+          "confidence": 0.30000000000000004,
+          "is_correct": false,
+          "processing_time": 0.0009887218475341797
+        },
+        {
+          "input": "allah y3teeki el 3afye",
+          "expected": "الله يعطيكي العافية",
+          "actual": "اللإه يعطيكي يل عإفية",
+          "confidence": 0.5,
+          "is_correct": false,
+          "processing_time": 0.0069539546966552734
+        }
+      ]
+    }
+  },
+  "overall_accuracy": 0.30303030303030304,
+  "total_tests": 99,
+  "correct_tests": 30,
+  "average_confidence": 0.6036565656565651,
+  "average_processing_time": 0.00021605058149857953,
+  "dialect_comparison": {},
+  "failed_cases": [
+    {
+      "input": "ahlan w sahlan",
+      "expected": "أهلا وسهلا",
+      "actual": "أحلإن و صإحلان",
+      "category": "greetings"
+    },
+    {
+      "input": "shu akhbarak",
+      "expected": "شو أخبارك",
+      "actual": "صحو إكحبإراك",
+      "category": "common_phrases"
+    },
+    {
+      "input": "shw a5barak",
+      "expected": "شو أخبارك",
+      "actual": "سحو اخبإرأك",
+      "category": "common_phrases"
+    },
+    {
+      "input": "mama",
+      "expected": "ماما",
+      "actual": "مامإ",
+      "category": "family_terms"
+    },
+    {
+      "input": "baba",
+      "expected": "بابا",
+      "actual": "بابإ",
+      "category": "family_terms"
+    },
+    {
+      "input": "papa",
+      "expected": "بابا",
+      "actual": "بابإ",
+      "category": "family_terms"
+    },
+    {
+      "input": "akhti",
+      "expected": "أختي",
+      "actual": "اكهطي",
+      "category": "family_terms"
+    },
+    {
+      "input": "akhi",
+      "expected": "أخي",
+      "actual": "إكهي",
+      "category": "family_terms"
+    },
+    {
+      "input": "ibn",
+      "expected": "ابن",
+      "actual": "يبن",
+      "category": "family_terms"
+    },
+    {
+      "input": "bint",
+      "expected": "بنت",
+      "actual": "بينت",
+      "category": "family_terms"
+    },
+    {
+      "input": "sitti",
+      "expected": "ستي",
+      "actual": "صيتتي",
+      "category": "family_terms"
+    },
+    {
+      "input": "jiddi",
+      "expected": "جدي",
+      "actual": "جيضدي",
+      "category": "family_terms"
+    },
+    {
+      "input": "b7eb",
+      "expected": "بحب",
+      "actual": "بحيب",
+      "category": "verbs"
+    },
+    {
+      "input": "ba7eb",
+      "expected": "بأحب",
+      "actual": "بإحيب",
+      "category": "verbs"
+    },
+    {
+      "input": "b7ib",
+      "expected": "بحب",
+      "actual": "بحيب",
+      "category": "verbs"
+    },
+    {
+      "input": "bade",
+      "expected": "بدي",
+      "actual": "بادة",
+      "category": "verbs"
+    },
+    {
+      "input": "badi",
+      "expected": "بدي",
+      "actual": "بإدي",
+      "category": "verbs"
+    },
+    {
+      "input": "bidy",
+      "expected": "بدي",
+      "actual": "بيضي",
+      "category": "verbs"
+    },
+    {
+      "input": "rah",
+      "expected": "راح",
+      "actual": "راه",
+      "category": "verbs"
+    },
+    {
+      "input": "ija",
+      "expected": "إجا",
+      "actual": "يجإ",
+      "category": "verbs"
+    },
+    {
+      "input": "ta3al",
+      "expected": "تعال",
+      "actual": "تاعأل",
+      "category": "verbs"
+    },
+    {
+      "input": "ta3ali",
+      "expected": "تعالي",
+      "actual": "طأعالي",
+      "category": "verbs"
+    },
+    {
+      "input": "roo7",
+      "expected": "روح",
+      "actual": "رووح",
+      "category": "verbs"
+    },
+    {
+      "input": "rou7",
+      "expected": "روح",
+      "actual": "رووح",
+      "category": "verbs"
+    },
+    {
+      "input": "shoof",
+      "expected": "شوف",
+      "actual": "شووف",
+      "category": "verbs"
+    },
+    {
+      "input": "shouf",
+      "expected": "شوف",
+      "actual": "شووف",
+      "category": "verbs"
+    },
+    {
+      "input": "a3mel",
+      "expected": "أعمل",
+      "actual": "إعميل",
+      "category": "verbs"
+    },
+    {
+      "input": "a3mal",
+      "expected": "أعمل",
+      "actual": "اعمأل",
+      "category": "verbs"
+    },
+    {
+      "input": "wa7ad",
+      "expected": "واحد",
+      "actual": "وإحاد",
+      "category": "numbers_time"
+    },
+    {
+      "input": "had",
+      "expected": "حد",
+      "actual": "حاد",
+      "category": "numbers_time"
+    },
+    {
+      "input": "tnen",
+      "expected": "تنين",
+      "actual": "طنين",
+      "category": "numbers_time"
+    },
+    {
+      "input": "itnen",
+      "expected": "اتنين",
+      "actual": "يطنين",
+      "category": "numbers_time"
+    },
+    {
+      "input": "tlate",
+      "expected": "تلاتة",
+      "actual": "طلاتة",
+      "category": "numbers_time"
+    },
+    {
+      "input": "thalatha",
+      "expected": "ثلاثة",
+      "actual": "تحإلأطحا",
+      "category": "numbers_time"
+    },
+    {
+      "input": "youm",
+      "expected": "يوم",
+      "actual": "يووم",
+      "category": "numbers_time"
+    },
+    {
+      "input": "nhar",
+      "expected": "نهار",
+      "actual": "نحار",
+      "category": "numbers_time"
+    },
+    {
+      "input": "sa3a",
+      "expected": "ساعة",
+      "actual": "صإعا",
+      "category": "numbers_time"
+    },
+    {
+      "input": "wa2t",
+      "expected": "وقت",
+      "actual": "وإءت",
+      "category": "numbers_time"
+    },
+    {
+      "input": "bukra",
+      "expected": "بكرا",
+      "actual": "بوكرا",
+      "category": "numbers_time"
+    },
+    {
+      "input": "boukra",
+      "expected": "بكرا",
+      "actual": "بووكرأ",
+      "category": "numbers_time"
+    },
+    {
+      "input": "mberi7",
+      "expected": "مبارح",
+      "actual": "مبيريح",
+      "category": "numbers_time"
+    },
+    {
+      "input": "ams",
+      "expected": "أمس",
+      "actual": "امص",
+      "category": "numbers_time"
+    },
+    {
+      "input": "akl",
+      "expected": "أكل",
+      "actual": "اكل",
+      "category": "food_basic"
+    },
+    {
+      "input": "akel",
+      "expected": "أكل",
+      "actual": "اكيل",
+      "category": "food_basic"
+    },
+    {
+      "input": "may",
+      "expected": "مي",
+      "actual": "مأي",
+      "category": "food_basic"
+    },
+    {
+      "input": "mayy",
+      "expected": "مي",
+      "actual": "مإيي",
+      "category": "food_basic"
+    },
+    {
+      "input": "khubz",
+      "expected": "خبز",
+      "actual": "خوبظ",
+      "category": "food_basic"
+    },
+    {
+      "input": "khobz",
+      "expected": "خبز",
+      "actual": "خوبظ",
+      "category": "food_basic"
+    },
+    {
+      "input": "lahme",
+      "expected": "لحمة",
+      "actual": "لاحمة",
+      "category": "food_basic"
+    },
+    {
+      "input": "la7me",
+      "expected": "لحمة",
+      "actual": "لاحمة",
+      "category": "food_basic"
+    },
+    {
+      "input": "samak",
+      "expected": "سمك",
+      "actual": "صامأك",
+      "category": "food_basic"
+    },
+    {
+      "input": "samek",
+      "expected": "سمك",
+      "actual": "سأميك",
+      "category": "food_basic"
+    },
+    {
+      "input": "helou",
+      "expected": "حلو",
+      "actual": "حةلوو",
+      "category": "adjectives"
+    },
+    {
+      "input": "hilou",
+      "expected": "حلو",
+      "actual": "حيلوو",
+      "category": "adjectives"
+    },
+    {
+      "input": "7lou",
+      "expected": "حلو",
+      "actual": "حلوو",
+      "category": "adjectives"
+    },
+    {
+      "input": "kter",
+      "expected": "كتر",
+      "actual": "كتير",
+      "category": "adjectives"
+    },
+    {
+      "input": "waijd",
+      "expected": "وايد",
+      "actual": "وأيجد",
+      "category": "adjectives"
+    },
+    {
+      "input": "shway",
+      "expected": "شوي",
+      "actual": "سهوإي",
+      "category": "adjectives"
+    },
+    {
+      "input": "schwayy",
+      "expected": "شوي",
+      "actual": "سكحوايي",
+      "category": "adjectives"
+    },
+    {
+      "input": "kabir",
+      "expected": "كبير",
+      "actual": "كأبير",
+      "category": "adjectives"
+    },
+    {
+      "input": "zghir",
+      "expected": "زغير",
+      "actual": "زغحير",
+      "category": "adjectives"
+    },
+    {
+      "input": "saghir",
+      "expected": "صغير",
+      "actual": "صأجحير",
+      "category": "adjectives"
+    },
+    {
+      "input": "habibi ya nour el 3ein",
+      "expected": "حبيبي يا نور العين",
+      "actual": "هإبيبي يا ناور يل عيين",
+      "category": "complex_phrases"
+    },
+    {
+      "input": "wallah ma b3ref",
+      "expected": "والله ما بعرف",
+      "actual": "وإللاح ما بعرةف",
+      "category": "complex_phrases"
+    },
+    {
+      "input": "sho betgool",
+      "expected": "شو بتقول",
+      "actual": "شو بةطغوول",
+      "category": "complex_phrases"
+    },
+    {
+      "input": "ashams mar7aban",
+      "expected": "أشمس مرحبا",
+      "actual": "إسحامس مارحأبإن",
+      "category": "complex_phrases"
+    },
+    {
+      "input": "b7ebak ktir",
+      "expected": "بحبك كتير",
+      "actual": "بحةباك كتير",
+      "category": "complex_phrases"
+    },
+    {
+      "input": "tfadalo 3al akl",
+      "expected": "تفضلوا عالأكل",
+      "actual": "طفإدالو عأل أكل",
+      "category": "complex_phrases"
+    },
+    {
+      "input": "allah y3teeki el 3afye",
+      "expected": "الله يعطيكي العافية",
+      "actual": "اللإه يعطيكي يل عإفية",
+      "category": "complex_phrases"
+    }
+  ],
+  "edge_cases": []
+}
